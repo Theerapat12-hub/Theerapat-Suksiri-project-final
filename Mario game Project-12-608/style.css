@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+
+* {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #FFB3BA, #FFCCCB, #FFFFBA, #BAE1FF, #E0BBE4, #FFDFD3);
+  min-height: 100vh;
+}
+
+#board {
+  background: linear-gradient(90deg, #FF6B6B, #FFA500, #FFD93D, #6BCB77, #4D96FF, #9D4EDD);
+  border-bottom: 20px solid rgb(68, 209, 24);
+}
+
+button {
+  width: 160px;
+  height: 45px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  background-color: lightgreen;
+  color: darkgreen;
+  border: none;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: darkgreen;
+  color: lightgreen;
+}
